@@ -1,0 +1,8 @@
+# === Oracle connection (edit these) ===
+spring:
+  datasource:
+    url: jdbc:oracle:thin:@//localhost:1521/XEPDB1
+    username: SYSTEM
+    password: P@ssw0rd()
+    driver-class-name: oracle.jdbc.OracleDriver
+
